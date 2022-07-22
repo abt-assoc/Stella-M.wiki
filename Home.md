@@ -1,4 +1,4 @@
-# You must have a GitHub login to log an issue. Please see below for instructions. #
+# Thank you for your interest in Stella M. To provide feedback, submit a question, or receive assistance with a technical issue, please create a GitHub login and create a new issue. You can also review issues submitted by others. #
 
 ### [Click here to move to Issues page](https://github.com/abt-assoc/Stella-M/issues) ###
 
